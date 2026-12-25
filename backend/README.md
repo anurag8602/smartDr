@@ -9,4 +9,4 @@ FastAPI service for the SMART-DR application.
 3. Start the development server from this directory: `uvicorn app.main:app --reload`.
 4. Open `http://127.0.0.1:8000/docs` for the interactive API docs.
 
-Health check: `GET /api/v1/health`.
+Health check: `GET /api/health`.
